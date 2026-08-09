@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "path-that-svg": "^1.2.4",
-    "svgo": "^2.8.0",
+    "svgo": "^4.0.0",
     "svgtofont": "^3.17.6",
     "typescript": "^4.5.4",
     "vite": "^8.0.0"
